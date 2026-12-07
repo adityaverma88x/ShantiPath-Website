@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #faf7f2;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header - Deep Spiritual Maroon */
+header {
+    background-color: #4e2a1e;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #4e2a1e;
+    text-align: center;
+    padding: 10px 0 16px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a.active {
+    text-decoration: underline;
+}
+
+/* Main Container */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading with Bottom Line */
+h2 {
+    color: #4e2a1e;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #4e2a1e;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #4e2a1e;
+    margin-bottom: 8px;
+}
+
+/* Divider Line */
+hr {
+    border: none;
+    border-top: 1px solid #d6ccc2;
+    margin: 15px 0;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Inputs Styling */
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #4e2a1e;
+    outline: none;
+}
+
+/* Simple Button */
+button {
+    background-color: #4e2a1e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Table for Schedule */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid #d6ccc2;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    color: #4e2a1e;
+    background-color: #f5efe6;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4e2a1e;
+    color: white;
+    margin-top: 40px;
+    font-size: 14px;
+}
